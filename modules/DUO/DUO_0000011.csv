@@ -1,0 +1,2 @@
+Attribute,Description,Valid Values,DependsOn,DependsOn Component,Required,Parent,Validation Rules,Properties,Source,module,multivalue,columnType,Ontology,Notes,UsedIn
+DUO:0000011,Population Origins or Ancestry Research Only (POA): This data use permission indicates that use of the data is limited to the study of population origins or ancestry.,,,,FALSE,,,,http://purl.obolibrary.org/obo/DUO_0000011,DUO,,STRING,http://purl.obolibrary.org/obo/DUO_0000011,DUO shorthand: POA,

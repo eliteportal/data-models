@@ -1,0 +1,2 @@
+Attribute,Description,Valid Values,DependsOn,DependsOn Component,Required,Parent,Validation Rules,Properties,Source,module,multivalue,columnType,Ontology,Notes,UsedIn
+DUO:0000022,"Geographical Restriction (GS): This data use modifier indicates that use is limited to within a specific geographic region. If selecting this term, provide the ISO 3166-1 alpha-2 country code(s) in geographicalRestriction.",,geographicalRestriction,,FALSE,,,,http://purl.obolibrary.org/obo/DUO_0000022,DUO,,STRING,http://purl.obolibrary.org/obo/DUO_0000022,DUO shorthand: GS,

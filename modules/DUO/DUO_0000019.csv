@@ -1,0 +1,2 @@
+Attribute,Description,Valid Values,DependsOn,DependsOn Component,Required,Parent,Validation Rules,Properties,Source,module,multivalue,columnType,Ontology,Notes,UsedIn
+DUO:0000019,Publication Required (PUB): This data use modifier indicates that requestor agrees to make results of studies using the data available to the larger scientific community.,,,,FALSE,,,,http://purl.obolibrary.org/obo/DUO_0000019,DUO,,STRING,http://purl.obolibrary.org/obo/DUO_0000019,DUO shorthand: PUB,

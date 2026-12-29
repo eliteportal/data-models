@@ -1,0 +1,2 @@
+Attribute,Description,Valid Values,DependsOn,DependsOn Component,Required,Parent,Validation Rules,Properties,Source,module,multivalue,columnType,Ontology,Notes,UsedIn
+DUO:0000045,Not-for-Profit Organisation Use Only (NPU): This data use modifier indicates that use of the data is limited to not-for-profit organizations.,,,,FALSE,,,,http://purl.obolibrary.org/obo/DUO_0000045,DUO,,STRING,http://purl.obolibrary.org/obo/DUO_0000045,DUO shorthand: NPU,
