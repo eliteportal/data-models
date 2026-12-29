@@ -1,0 +1,2 @@
+Attribute,Description,Valid Values,DependsOn,DependsOn Component,Required,Parent,Validation Rules,Properties,Source,module,multivalue,columnType,Ontology,Notes,UsedIn
+DUO:0000025,"Time Limit on Use (TS): This data use modifier indicates that use is approved for a specific number of months. If selecting this term, provide the time limit in months in timeLimitOnUse.",,timeLimitOnUse,,FALSE,,,,http://purl.obolibrary.org/obo/DUO_0000025,DUO,,STRING,http://purl.obolibrary.org/obo/DUO_0000025,DUO shorthand: TS,

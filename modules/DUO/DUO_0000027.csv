@@ -1,0 +1,2 @@
+Attribute,Description,Valid Values,DependsOn,DependsOn Component,Required,Parent,Validation Rules,Properties,Source,module,multivalue,columnType,Ontology,Notes,UsedIn
+DUO:0000027,Project Specific Restriction (PS): This data use modifier indicates that use is limited to use within an approved project.,,,,FALSE,,,,http://purl.obolibrary.org/obo/DUO_0000027,DUO,,STRING,http://purl.obolibrary.org/obo/DUO_0000027,DUO shorthand: PS,

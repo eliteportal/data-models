@@ -1,0 +1,2 @@
+Attribute,Description,Valid Values,DependsOn,DependsOn Component,Required,Parent,Validation Rules,Properties,Source,module,multivalue,columnType,Ontology,Notes,UsedIn
+DUO:0000028,"Institution Specific Restriction (IS): This data use modifier indicates that use is limited to use within an approved institution. If selecting this term, provide the ROR ID(s) of the institution(s) in institutionSpecificRestriction.",,institutionSpecificRestriction,,FALSE,,,,http://purl.obolibrary.org/obo/DUO_0000028,DUO,,STRING,http://purl.obolibrary.org/obo/DUO_0000028,DUO shorthand: IS,
